@@ -1,0 +1,5 @@
+{"items":[
+ {"id":"a4","title":"Twin Flames - Book","urlId":"twinflames","body":"<p>The Twin Flames book.</p>","items":[{"assetUrl":"https://images.squarespace-cdn.com/content/v1/x/tf.jpg"}],"variants":[{"sku":"SQ3151278","qtyInStock":0,"priceMoney":{"value":"50.00"}}]},
+ {"id":"a5","title":"Moments of the Unknown No. 16: A Ballet of Green and Pink Energies","urlId":"motu-16-a-ballet-of-green-and-pink-energies","body":"<p>No. 16.</p>","items":[{"assetUrl":"https://images.squarespace-cdn.com/content/v1/x/moments-of-the-unknown-16.jpg"}],"variants":[{"sku":"MOTU-16","qtyInStock":1,"price":350000}]},
+ {"id":"a6","title":"Unrelated gift card","urlId":"gift","variants":[{"sku":"GIFT","qtyInStock":5,"priceMoney":{"value":"25.00"}}]}
+]}
